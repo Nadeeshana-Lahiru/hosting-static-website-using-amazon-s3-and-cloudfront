@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorHub - Product Details</title>
+    <meta name="description" content="View product details, ingredients, nutrition, and reviews.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils"></i> Flavor<span>Hub</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#menu" class="nav-link">Menu</a>
+                <a href="index.html#popular" class="nav-link active">Popular</a>
+                <a href="index.html#offers" class="nav-link">Offers</a>
+                <a href="index.html#recipes" class="nav-link">Recipes</a>
+                <a href="index.html#blog" class="nav-link">Blog</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">3</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <section class="product-hero">
+            <div class="container">
+                <div class="crumbs">
+                    <a href="index.html" class="crumb-link">Home</a>
+                    <span class="crumb-sep">/</span>
+                    <a href="index.html#popular" class="crumb-link">Popular</a>
+                    <span class="crumb-sep">/</span>
+                    <span class="crumb-current" id="crumbName">Product</span>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-media reveal">
+                        <div class="media-stage">
+                            <div class="media-glow"></div>
+                            <img id="productMainImg" src="" alt="" width="900" height="700" decoding="async" fetchpriority="high">
+                            <div class="media-badges">
+                                <span class="pill pill-hot" id="pillHot"><i class="fas fa-fire"></i> Hot</span>
+                                <span class="pill pill-new" id="pillNew"><i class="fas fa-sparkles"></i> New</span>
+                                <span class="pill pill-ship"><i class="fas fa-shipping-fast"></i> 30 min</span>
+                            </div>
+                        </div>
+                        <div class="media-thumbs" id="mediaThumbs" aria-label="Product gallery thumbnails"></div>
+                    </div>
+
+                    <div class="product-info reveal">
+                        <h1 class="product-title" id="productTitle">Product</h1>
+                        <p class="product-sub" id="productDesc">—</p>
+
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Rating</span>
+                                <span class="meta-value"><i class="fas fa-star"></i> <span id="productRating">4.8</span></span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value"><i class="fas fa-bolt"></i> <span id="productCal">520</span> kcal</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Category</span>
+                                <span class="meta-value"><i class="fas fa-tag"></i> <span id="productCat">Popular</span></span>
+                            </div>
+                        </div>
+
+                        <div class="price-row">
+                            <div class="price-stack">
+                                <span class="price-now" id="productPrice">$0.00</span>
+                                <span class="price-note">Taxes included</span>
+                            </div>
+                            <div class="qty">
+                                <button class="qty-btn" id="qtyMinus" type="button" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input class="qty-input" id="qtyInput" type="number" min="1" value="1" aria-label="Quantity">
+                                <button class="qty-btn" id="qtyPlus" type="button" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="cta-row">
+                            <button class="btn btn-primary cta-primary" id="addToCartBtn" type="button">
+                                <i class="fas fa-shopping-bag"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-outline cta-secondary" id="buyNowBtn" type="button">
+                                <i class="fas fa-bolt"></i> Buy Now
+                            </button>
+                        </div>
+
+                        <div class="trust-row">
+                            <div class="trust"><i class="fas fa-leaf"></i> Fresh ingredients</div>
+                            <div class="trust"><i class="fas fa-shield"></i> Safe packaging</div>
+                            <div class="trust"><i class="fas fa-headset"></i> 24/7 support</div>
+                        </div>
+
+                        <div class="tabs reveal" id="tabs">
+                            <div class="tab-list" role="tablist" aria-label="Product details">
+                                <button class="tab-btn active" data-tab="details" type="button" role="tab" aria-selected="true">Details</button>
+                                <button class="tab-btn" data-tab="ingredients" type="button" role="tab" aria-selected="false">Ingredients</button>
+                                <button class="tab-btn" data-tab="nutrition" type="button" role="tab" aria-selected="false">Nutrition</button>
+                                <button class="tab-btn" data-tab="reviews" type="button" role="tab" aria-selected="false">Reviews</button>
+                            </div>
+                            <div class="tab-panels">
+                                <div class="tab-panel active" id="tab-details" role="tabpanel">
+                                    <ul class="detail-list" id="detailList"></ul>
+                                </div>
+                                <div class="tab-panel" id="tab-ingredients" role="tabpanel">
+                                    <div class="chips" id="ingredientsChips"></div>
+                                </div>
+                                <div class="tab-panel" id="tab-nutrition" role="tabpanel">
+                                    <div class="nutrition-grid" id="nutritionGrid"></div>
+                                </div>
+                                <div class="tab-panel" id="tab-reviews" role="tabpanel">
+                                    <div class="reviews" id="reviewsList"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">You might also like</h2>
+                    <p class="section-sub">Hand-picked items that pair perfectly</p>
+                </div>
+                <div class="related-grid" id="relatedGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo"><i class="fas fa-utensils"></i> Flavor<span>Hub</span></h3>
+                    <p>Delivering happiness one meal at a time. Fresh, delicious, and always on time.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#menu">Menu</a>
+                    <a href="index.html#popular">Popular</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <a href="index.html#menu">Burgers</a>
+                    <a href="index.html#menu">Pizza</a>
+                    <a href="index.html#menu">Steaks</a>
+                    <a href="index.html#menu">Desserts</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Main streed road, Colombo, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +45 6767 888</p>
+                    <p><i class="fas fa-envelope"></i> info@flavorhub.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlavorHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="store.js"></script>
+    <script src="ui.js"></script>
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

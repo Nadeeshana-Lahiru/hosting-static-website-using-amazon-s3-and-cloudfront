@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorHub - Cart</title>
+    <meta name="description" content="Review your cart, enter address, and place your order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils"></i> Flavor<span>Hub</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#menu" class="nav-link">Menu</a>
+                <a href="index.html#popular" class="nav-link">Popular</a>
+                <a href="index.html#offers" class="nav-link">Offers</a>
+                <a href="index.html#recipes" class="nav-link">Recipes</a>
+                <a href="index.html#blog" class="nav-link">Blog</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page">
+        <section class="cart-hero">
+            <div class="container">
+                <div class="cart-head reveal">
+                    <div>
+                        <h1 class="cart-title">Your Cart</h1>
+                        <p class="cart-sub">Review items, enter delivery address, and place your order.</p>
+                    </div>
+                    <div class="cart-actions">
+                        <a class="btn btn-outline" href="index.html#popular"><i class="fas fa-arrow-left"></i> Continue shopping</a>
+                        <button class="btn btn-outline danger" id="clearCartBtn" type="button"><i class="fas fa-trash"></i> Clear</button>
+                    </div>
+                </div>
+
+                <div class="cart-grid">
+                    <section class="cart-items reveal" aria-label="Cart items">
+                        <div class="cart-items-head">
+                            <span class="muted">Item</span>
+                            <span class="muted">Qty</span>
+                            <span class="muted">Price</span>
+                        </div>
+                        <div id="cartItemsList"></div>
+
+                        <div class="empty-state" id="emptyState">
+                            <div class="empty-icon"><i class="fas fa-bag-shopping"></i></div>
+                            <h3>Your cart is empty</h3>
+                            <p>Add some delicious items and come back to place an order.</p>
+                            <a class="btn btn-primary" href="index.html#popular">Browse popular</a>
+                        </div>
+                    </section>
+
+                    <aside class="cart-side reveal" aria-label="Order summary">
+                        <div class="summary-card">
+                            <h3>Order Summary</h3>
+                            <div class="sum-row"><span>Subtotal</span><span id="sumSubtotal">$0.00</span></div>
+                            <div class="sum-row discount" id="sumDiscountRow" style="display:none"><span>Discount</span><span id="sumDiscount">-$0.00</span></div>
+                            <div class="sum-row"><span>Delivery</span><span id="sumDelivery">$0.00</span></div>
+                            <div class="sum-row"><span>Tax</span><span id="sumTax">$0.00</span></div>
+                            <div class="sum-divider"></div>
+                            <div class="sum-row total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+
+                            <div class="promo">
+                                <div class="promo-badge"><i class="fas fa-truck"></i> Free delivery over $30</div>
+                            </div>
+
+                            <div class="checkout-options">
+                                <div class="opt">
+                                    <span class="opt-title">Shipping</span>
+                                    <div class="opt-controls" role="radiogroup" aria-label="Shipping options">
+                                        <label class="radio">
+                                            <input type="radio" name="ship" value="standard" checked>
+                                            <span>Standard</span>
+                                        </label>
+                                        <label class="radio">
+                                            <input type="radio" name="ship" value="express">
+                                            <span>Express</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="opt">
+                                    <span class="opt-title">Coupon</span>
+                                    <div class="coupon">
+                                        <input id="couponInput" type="text" placeholder="FLAVOR10">
+                                        <button class="btn btn-outline" id="applyCouponBtn" type="button">Apply</button>
+                                    </div>
+                                    <p class="tiny muted">Try <strong>FLAVOR10</strong> (10% off) or <strong>WELCOME5</strong> ($5 off).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="address-card" id="addressForm">
+                            <h3>Delivery Address</h3>
+                            <div class="field-row">
+                                <div class="field">
+                                    <label>Full name</label>
+                                    <input id="addrName" type="text" placeholder="Your name" required>
+                                </div>
+                                <div class="field">
+                                    <label>Phone</label>
+                                    <input id="addrPhone" type="tel" placeholder="+94 7X XXX XXXX" required>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label>Address</label>
+                                <input id="addrLine" type="text" placeholder="Street, building, apartment" required>
+                            </div>
+                            <div class="field-row">
+                                <div class="field">
+                                    <label>City</label>
+                                    <input id="addrCity" type="text" placeholder="Colombo" required>
+                                </div>
+                                <div class="field">
+                                    <label>Postal code</label>
+                                    <input id="addrZip" type="text" placeholder="00000" required>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label>Note (optional)</label>
+                                <textarea id="addrNote" rows="3" placeholder="Delivery instructions"></textarea>
+                            </div>
+
+                            <button class="btn btn-primary place" id="placeOrderBtn" type="submit">
+                                <i class="fas fa-credit-card"></i> Place Order
+                            </button>
+                            <p class="tiny muted">By placing an order you agree to our terms and privacy policy.</p>
+                        </form>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Confirmation modal -->
+    <div class="modal" id="confirmModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close="true"></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-label="Confirm order">
+            <div class="modal-top">
+                <div class="modal-icon"><i class="fas fa-circle-check"></i></div>
+                <div>
+                    <h3>Confirm your order</h3>
+                    <p class="muted">Please verify your cart and delivery address before placing the order.</p>
+                </div>
+            </div>
+            <div class="modal-summary">
+                <div class="sum-row"><span>Items</span><span id="modalItems">0</span></div>
+                <div class="sum-row total"><span>Total</span><span id="modalTotal">$0.00</span></div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-outline" id="cancelOrderBtn" type="button">Cancel</button>
+                <button class="btn btn-primary" id="confirmOrderBtn" type="button"><i class="fas fa-lock"></i> Confirm Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success toast -->
+    <div class="toast" id="toast" aria-hidden="true">
+        <div class="toast-card">
+            <i class="fas fa-check"></i>
+            <span id="toastText">Order placed successfully.</span>
+        </div>
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlavorHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="store.js"></script>
+    <script src="ui.js"></script>
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

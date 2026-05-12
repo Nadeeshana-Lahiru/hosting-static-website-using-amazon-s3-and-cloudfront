@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavor Hub - Enjoy Our Delicious Meal</title>
+    <meta name="description" content="Order delicious meals online. Fresh ingredients, fast delivery, amazing taste.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <i class="fas fa-utensils"></i> Flavor<span>Hub</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#popular" class="nav-link">Popular</a>
+                <a href="#offers" class="nav-link">Offers</a>
+                <a href="#recipes" class="nav-link">Recipes</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">3</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-decor">
+            <div class="cherry-blossom cb-1"><i class="fas fa-asterisk"></i></div>
+            <div class="cherry-blossom cb-2"><i class="fas fa-asterisk"></i></div>
+            <div class="cherry-blossom cb-3"><i class="fas fa-sun"></i></div>
+            <div class="cherry-blossom cb-4"><i class="fas fa-asterisk"></i></div>
+            <div class="cherry-blossom cb-5"><i class="fas fa-circle"></i></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Enjoy Our<br>Delicious Meal</h1>
+                <p class="hero-subtitle">Fresh ingredients, amazing taste, delivered to your doorstep. Experience the finest cuisine crafted with love and passion.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">Order Now</a>
+                    <a href="#popular" class="btn btn-outline">View Menu</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-circle">
+                    <img id="heroMainImage" src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=960&q=85" alt="Roasted chicken dish on a plate" width="640" height="640" fetchpriority="high" decoding="async">
+                </div>
+                <div class="hero-badge badge-top">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=256&q=80" alt="Wood-fired pizza" width="128" height="128" loading="lazy" decoding="async">
+                </div>
+                <div class="hero-badge badge-right">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=256&q=80" alt="Fresh gourmet salad" width="128" height="128" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+        <!-- Hero Thumbnails -->
+        <div class="hero-thumbnails">
+            <div class="thumb-item active" data-hero="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=200&q=80" alt="Roasted chicken dish thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+            <div class="thumb-item" data-hero="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=200&q=80" alt="Wood-fired pizza thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+            <div class="thumb-item" data-hero="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=200&q=80" alt="Cheeseburger thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+            <div class="thumb-item" data-hero="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=200&q=80" alt="Steak thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+            <div class="thumb-item" data-hero="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=200&q=80" alt="Salad thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+            <div class="thumb-item" data-hero="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=960&q=85"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=200&q=80" alt="Chocolate cake thumbnail" width="80" height="80" loading="lazy" decoding="async"></div>
+        </div>
+    </section>
+
+    <!-- Delivery Banner -->
+    <section class="delivery-banner">
+        <div class="container delivery-inner">
+            <div class="delivery-text">
+                <i class="fas fa-truck"></i>
+                <span>Free Delivery on orders above $30</span>
+            </div>
+            <div class="delivery-icons">
+                <div class="d-icon"><i class="fas fa-clock"></i> 30 Min</div>
+                <div class="d-icon"><i class="fas fa-star"></i> Best Quality</div>
+                <div class="d-icon"><i class="fas fa-gift"></i> Surprise Gifts</div>
+            </div>
+            <div class="delivery-scooter">
+                <i class="fas fa-motorcycle"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="featured-menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Menu</h2>
+                <p class="section-sub">Discover our chef's special selections</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card dark-card product-link" data-product="gourmet-burgers">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Gourmet burger with cheese" width="800" height="500" loading="lazy" decoding="async">
+                    <div class="featured-info">
+                        <h3>Gourmet Burgers</h3>
+                        <p>Juicy, handcrafted burgers</p>
+                        <span class="price">From $12.99</span>
+                    </div>
+                </div>
+                <div class="featured-card dark-card product-link" data-product="prime-steaks">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled steak dinner" width="800" height="500" loading="lazy" decoding="async">
+                    <div class="featured-info">
+                        <h3>Prime Steaks</h3>
+                        <p>Premium cuts, perfect sear</p>
+                        <span class="price">From $24.99</span>
+                    </div>
+                </div>
+                <div class="featured-card dark-card product-link" data-product="italian-pasta">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=85" alt="Shrimp pasta in white wine sauce" width="800" height="500" loading="lazy" decoding="async">
+                    <div class="featured-info">
+                        <h3>Italian Pasta</h3>
+                        <p>Authentic Italian flavors</p>
+                        <span class="price">From $14.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Most Popular Section -->
+    <section class="popular-section" id="popular">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Most Popular</h2>
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="burger">Burger</button>
+                    <button class="filter-btn" data-filter="pizza">Pizza</button>
+                    <button class="filter-btn" data-filter="steak">Steak</button>
+                    <button class="filter-btn" data-filter="dessert">Dessert</button>
+                </div>
+            </div>
+            <div class="popular-grid" id="popularGrid">
+                <div class="popular-card product-link" data-category="steak" data-product="grilled-ribeye">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=640&q=85" alt="Grilled ribeye steak" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Grilled Ribeye to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Grilled Ribeye</h4><div class="card-meta"><span class="card-price">$28.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.9</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="burger" data-product="classic-cheese-burger">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=640&q=85" alt="Classic cheeseburger" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Classic Cheese Burger to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Classic Cheese Burger</h4><div class="card-meta"><span class="card-price">$14.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.8</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="pizza" data-product="margherita-pizza">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=640&q=85" alt="Margherita pizza" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Margherita Pizza to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Margherita Pizza</h4><div class="card-meta"><span class="card-price">$16.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.7</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="steak" data-product="grilled-chicken">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=640&q=85" alt="Grilled chicken plate" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Grilled Chicken to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Grilled Chicken</h4><div class="card-meta"><span class="card-price">$18.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.6</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="dessert" data-product="chocolate-cake">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=640&q=85" alt="Chocolate layer cake" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Chocolate Cake to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Chocolate Cake</h4><div class="card-meta"><span class="card-price">$9.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.9</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="pizza" data-product="pepperoni-pizza">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=640&q=85" alt="Pepperoni pizza slice" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Pepperoni Pizza to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Pepperoni Pizza</h4><div class="card-meta"><span class="card-price">$18.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.8</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="burger" data-product="bbq-bacon-burger">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=640&q=85" alt="BBQ bacon burger" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add BBQ Bacon Burger to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>BBQ Bacon Burger</h4><div class="card-meta"><span class="card-price">$16.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.7</span></div></div>
+                </div>
+                <div class="popular-card product-link" data-category="steak" data-product="mixed-grill-platter">
+                    <div class="popular-img"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=85" alt="Mixed grill platter" width="640" height="480" loading="lazy" decoding="async"><div class="card-overlay"><button type="button" class="add-cart" aria-label="Add Mixed Grill Platter to cart"><i class="fas fa-plus"></i></button></div></div>
+                    <div class="popular-info"><h4>Mixed Grill Platter</h4><div class="card-meta"><span class="card-price">$32.99</span><span class="card-rating"><i class="fas fa-star"></i> 4.9</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers" id="offers">
+        <div class="container offers-inner">
+            <div class="offers-text">
+                <h5 class="offers-label">Special Offer</h5>
+                <h2 class="offers-title">We Provide Best<br>Quality Food</h2>
+                <p>Get amazing discounts on our premium burgers and combo meals. Limited time offer — order now and save big!</p>
+                <div class="offer-badges">
+                    <div class="offer-badge"><i class="fas fa-percent"></i> 30% OFF</div>
+                    <div class="offer-badge"><i class="fas fa-shipping-fast"></i> Free Delivery</div>
+                </div>
+                <a href="#" class="btn btn-primary">Get Offer</a>
+            </div>
+            <div class="offers-images">
+                <div class="offer-img-main">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=85" alt="Signature burger special" width="700" height="700" loading="lazy" decoding="async">
+                </div>
+                <div class="offer-img-sm offer-sm-1">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=320&q=80" alt="Gourmet burger close-up" width="160" height="160" loading="lazy" decoding="async">
+                </div>
+                <div class="offer-img-sm offer-sm-2">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=320&q=80" alt="Loaded burger with toppings" width="160" height="160" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Couple Section -->
+    <section class="about-section">
+        <div class="container about-inner">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85" alt="Team serving customers at FlavorHub" width="720" height="540" loading="lazy" decoding="async">
+                <div class="about-blob"></div>
+            </div>
+            <div class="about-text">
+                <h5 class="section-label">About Us</h5>
+                <h2>Discover Our<br>Amazing Recipes</h2>
+                <p>We believe food is more than just sustenance — it's an experience. Our chefs use the freshest ingredients to craft dishes that delight your taste buds and nourish your soul.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Fresh & Organic Ingredients</li>
+                    <li><i class="fas fa-check-circle"></i> Expert Chef Crafted Meals</li>
+                    <li><i class="fas fa-check-circle"></i> Fast & Reliable Delivery</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes-section" id="recipes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Recipes</h2>
+                <p class="section-sub">Explore our diverse recipe collection</p>
+            </div>
+            <div class="recipes-grid">
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Homemade pizza recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>Homemade Pizza</h4><p>Classic Italian recipe</p><span class="recipe-time"><i class="fas fa-clock"></i> 45 min</span></div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=85" alt="Creamy pasta recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>Creamy Pasta</h4><p>Rich and flavorful</p><span class="recipe-time"><i class="fas fa-clock"></i> 30 min</span></div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="BBQ wings recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>BBQ Wings</h4><p>Smoky & crispy</p><span class="recipe-time"><i class="fas fa-clock"></i> 40 min</span></div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=85" alt="Club sandwich recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>Club Sandwich</h4><p>Layered perfection</p><span class="recipe-time"><i class="fas fa-clock"></i> 15 min</span></div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=85" alt="Fresh salad recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>Fresh Salad</h4><p>Healthy & delicious</p><span class="recipe-time"><i class="fas fa-clock"></i> 10 min</span></div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-img"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=85" alt="Fluffy pancakes recipe" width="800" height="600" loading="lazy" decoding="async"></div>
+                    <div class="recipe-info"><h4>Fluffy Pancakes</h4><p>Breakfast classic</p><span class="recipe-time"><i class="fas fa-clock"></i> 20 min</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h4>Fresh Food</h4>
+                    <p>100% organic ingredients sourced daily from local farms</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h4>Fast Delivery</h4>
+                    <p>Get your food delivered in under 30 minutes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <h4>Best Quality</h4>
+                    <p>Award-winning cuisine prepared by expert chefs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h4>24/7 Support</h4>
+                    <p>Round-the-clock customer service at your fingertips</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Articles</h2>
+                <p class="section-sub">Food tips, stories & more</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=85" alt="Grilled food spread for summer grilling article" width="800" height="520" loading="lazy" decoding="async"></div>
+                    <div class="blog-info">
+                        <span class="blog-date"><i class="fas fa-calendar"></i> May 10, 2026</span>
+                        <h4>Top 10 Grilling Tips for Summer</h4>
+                        <p>Master the art of grilling with these expert tips...</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=85" alt="Healthy colorful salad bowl" width="800" height="520" loading="lazy" decoding="async"></div>
+                    <div class="blog-info">
+                        <span class="blog-date"><i class="fas fa-calendar"></i> May 8, 2026</span>
+                        <h4>Healthy Eating Made Simple</h4>
+                        <p>Discover easy ways to eat healthy without compromising taste...</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=85" alt="Dessert and pastry photography" width="800" height="520" loading="lazy" decoding="async"></div>
+                    <div class="blog-info">
+                        <span class="blog-date"><i class="fas fa-calendar"></i> May 5, 2026</span>
+                        <h4>The Secret to Perfect Desserts</h4>
+                        <p>Learn how our pastry chefs create magic in the kitchen...</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container newsletter-inner">
+            <div class="newsletter-text">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get exclusive deals and latest updates delivered to your inbox</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo"><i class="fas fa-utensils"></i> Flavor<span>Hub</span></h3>
+                    <p>Delivering happiness one meal at a time. Fresh, delicious, and always on time.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Our Menu</a>
+                    <a href="#">Services</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <a href="#">Burgers</a>
+                    <a href="#">Pizza</a>
+                    <a href="#">Steaks</a>
+                    <a href="#">Desserts</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Main streed road, Colombo, Sri Lanka</p>
+                    <p><i class="fas fa-phone"></i> +45 6767 888</p>
+                    <p><i class="fas fa-envelope"></i> info@flavorhub.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlavorHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="store.js"></script>
+    <script src="ui.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
